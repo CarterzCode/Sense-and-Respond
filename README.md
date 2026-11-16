@@ -6,10 +6,10 @@
 
 ## 1. System purpose
 
-- **Problem and real-world context:** TODO
-- **Intended user:** TODO
-- **What physical condition should your system monitor?** TODO
-- **How will the system's response help the user?** TODO
+- **Problem and real-world context:** The light in a basement needs to be turned off to not waste power, but should not be shut off if someone is down there
+- **Intended user:** Someone with a basement that is used infrequently
+- **What physical condition should your system monitor?** Movement in the basement
+- **How will the system's response help the user?** If there is movement detected in the basement, it will hold a timer, if the timer runs for long enough, it turns the light off.
 
 ## 2. System design
 
@@ -18,7 +18,7 @@
 > Replace the TODOs with your own system details. Show what each sensor measures, how the Arduino uses the readings to choose a state, and how the LCD and additional output respond.
 
 ```text
-Inputs (TODO) → Processing (TODO) → Outputs (TODO)
+Movement Sensor or button → Turn the light on if the button is pressed, or movement is detected. Turn the light off if movement hasn't been detected for five minutes → Set the state of the light based on the motion detector
 ```
 
 ### Inputs and outputs
@@ -27,9 +27,9 @@ Inputs (TODO) → Processing (TODO) → Outputs (TODO)
 
 | Device | Input or output | Arduino pin(s) | Analog or digital?  |
 | --- | --- | --- | --- |
-| TODO | Sensor input | TODO | TODO |
-| LCD | Output | TODO | TODO |
-| TODO | Additional output | TODO | TODO |
+| Motion Sensor | Sensor input | 2 | Digital |
+| LCD | Output | 9,10,11,12 | Digital |
+| White LED | Additional output | 3 | Digital |
 
 ### Decision table
 
@@ -37,8 +37,8 @@ Inputs (TODO) → Processing (TODO) → Outputs (TODO)
 
 | Sensor reading or condition | System state | LCD display | Additional output |
 | --- | --- | --- | --- |
-| TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO |
+| No motion for five minutes | Light is off | Says the light is off, no motion | Light is off |
+| Motion in the last five minutes | Light is on | Displays a timer and says there is motion | Light is on |
 
 ### Libraries
 
