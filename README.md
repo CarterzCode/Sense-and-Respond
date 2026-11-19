@@ -23,8 +23,6 @@ Movement Sensor or button → Turn the light on if the button is pressed, or mov
 
 ### Inputs and outputs
 
-> Identify each sensor and output device. Add rows for additional devices.
-
 | Device | Input or output | Arduino pin(s) | Analog or digital?  |
 | --- | --- | --- | --- |
 | Motion Sensor | Sensor input | 2 | Digital |
@@ -33,24 +31,12 @@ Movement Sensor or button → Turn the light on if the button is pressed, or mov
 
 ### Decision table
 
-> Plan at least two meaningful states that produce different responses based on sensor readings. Record the reading or condition that triggers each state. Record what sensor data the LCD displays and what the additional output (make sure to rename this to whatever the input is) does in each state.
-
 | Sensor reading or condition | System state | LCD display | Additional output |
 | --- | --- | --- | --- |
 | No motion for five minutes | Light is off | Says the light is off, no motion | Light is off |
 | Motion in the last five minutes | Light is on | Displays a timer and says there is motion | Light is on |
 
-### Libraries
-
-> Identify each library your Arduino sketch uses and briefly explain what it helps the program do. Add rows as needed. If you used no libraries, write “None.”
-
-| Library | What it does in your program |
-| --- | --- |
-| TODO | TODO |
-
 ## 3. Circuit design
-
-> Upload a screenshot of your TinkerCAD circuit or a labeled circuit diagram. Show the components, Arduino pins, power, and ground connections. Replace the image path below if you use a different filename.
 
 ![Circuit diagram](circuit.png)
 
