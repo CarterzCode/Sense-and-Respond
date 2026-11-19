@@ -1,9 +1,5 @@
 # Sense and Respond
 
-> **Remove the instructions in block quotes before you submit.**
-
-> Design, build, program, and test a system built using an Arduino that senses changes in a physical environment and responds automatically. Complete this README as you work. Keep your planning, testing evidence, and link to your video demo here.
-
 ## 1. System purpose
 
 - **Problem and real-world context:** The light in a basement needs to be turned off to not waste power, but should not be shut off if someone is down there
@@ -15,7 +11,6 @@
 
 ### System diagram
 
-> Replace the TODOs with your own system details. Show what each sensor measures, how the Arduino uses the readings to choose a state, and how the LCD and additional output respond.
 
 ```text
 Movement Sensor or button → Turn the light on if the button is pressed, or movement is detected. Turn the light off if movement hasn't been detected for five minutes → Set the state of the light based on the motion detector
@@ -60,6 +55,4 @@ Movement Sensor or button → Turn the light on if the button is pressed, or mov
 
 ## 5. Video Demonstration
 
-> Replace the placeholder below with a link to your video. Introduce the real-world problem, show the sensor detecting a change in physical conditions, and demonstrate how the system responds under different conditions. Use on-screen text or voice-over to explain how it works. 
-
-[Video demonstration](https://youtube.com/)
+[Video demonstration](https://youtu.be/czD13cKVzLI)
